@@ -1,0 +1,13 @@
+# File generati da Maven
+target/
+
+
+# File temporanei e di configurazione di Eclipse
+.classpath
+.project
+.settings/
+
+
+# File temporanei del sistema operativo
+.DS_Store
+Thumbs.db
