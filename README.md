@@ -44,9 +44,9 @@ Il progetto utilizza Maven per la compilazione e la creazione del pacchetto eseg
 
 __Per avviare il gioco:__
 
-__1. Compilare il progetto Maven utilizzando il comando mvn clean install__
-__2. Aprire la cartella target__
-__3. Avviare il file settemezzo-1.0-SNAPSHOT.jar__
+1. Compilare il progetto Maven utilizzando il comando mvn clean install
+2. Aprire la cartella target
+3. Avviare il file settemezzo-1.0-SNAPSHOT.jar
 
 È necessario disporre di Java 17 o versione successiva.
                     
