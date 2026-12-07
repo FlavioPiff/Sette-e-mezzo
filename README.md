@@ -21,7 +21,7 @@ L'obiettivo è ottenere un punteggio il più possibile vicino a 7,5 senza supera
 - La partita è composta da più mani e vince chi ne conquista il maggior numero.
 
 
-##Tecnologie utilizzate
+## Tecnologie utilizzate
 
 - Java 17: versione di riferimento per la compilazione.
 - Java Swing: realizzazione dell'interfaccia grafica.
@@ -29,7 +29,7 @@ L'obiettivo è ottenere un punteggio il più possibile vicino a 7,5 senza supera
 - Lombok:riduzione del codice ripetitivo.
 
 
-##Architettura del progetto
+## Architettura del progetto
 
 Il progetto utilizza il patter architetturale MVC (Model-View-Controller), che separa le responsabilità in tre livelli:
 
@@ -38,7 +38,7 @@ Il progetto utilizza il patter architetturale MVC (Model-View-Controller), che s
 * Controller: gestisce le interazioni dell'utente, coordina il Model e aggiorna la View.
 
 
-##Avvio del gioco
+## Avvio del gioco
 
 Il progetto utilizza Maven per la compilazione e la creazione del pacchetto eseguibile.
 
