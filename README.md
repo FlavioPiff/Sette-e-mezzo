@@ -37,30 +37,6 @@ Il progetto utilizza il patter architetturale MVC (Model-View-Controller), che s
 * View: gestisce l'interfaccia grafica e gli elementi visualizzati.
 * Controller: gestisce le interazioni dell'utente, coordina il Model e aggiorna la View.
 
-##Struttura del progetto
-
-src/
- |________ main/
-           |______ java/
-           |        |
-           |        |______ it/gioco/settemezzo/
-           |                  |
-           |                  |
-           |                  |______ controller/
-           |                  |
-           |                  |______ model/
-           |                  |
-           |                  |______ view/
-           |                  |
-           |                  |_______ Main.java
-           |                  
-           |
-           |____ resources/
-           |        |
-                    |_____ carte/
-                    |
-                    |______ immagine/
-
 
 ##Avvio del gioco
 
