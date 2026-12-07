@@ -42,11 +42,11 @@ Il progetto utilizza il patter architetturale MVC (Model-View-Controller), che s
 
 Il progetto utilizza Maven per la compilazione e la creazione del pacchetto eseguibile.
 
-Per avviare il gioco:
+__Per avviare il gioco:__
 
-1. Compilare il progetto Maven utilizzando il comando mvn clean install
-2. Aprire la cartella target
-3. Avviare il file settemezzo-1.0-SNAPSHOT.jar
+__1. Compilare il progetto Maven utilizzando il comando mvn clean install__
+__2. Aprire la cartella target__
+__3. Avviare il file settemezzo-1.0-SNAPSHOT.jar__
 
 È necessario disporre di Java 17 o versione successiva.
                     
